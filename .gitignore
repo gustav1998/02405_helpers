@@ -1,0 +1,13 @@
+# Local Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+# Books and other local documents must not be committed
+*.pdf
+# Local scratch work and secrets
+scratch/
+.env
+.env.*
