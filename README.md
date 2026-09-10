@@ -4,13 +4,13 @@ A personal workspace for reasoning through Jim Pitman’s *Probability* and chec
 
 ## Start in VS Code
 
-1. Open this folder in VS Code and install the recommended **Python** and **Jupyter** extensions if prompted.
-2. Open `exercises/week_01.py`.
-3. Select the Python interpreter `.venv/bin/python` using **Python: Select Interpreter**. If the Interactive Window asks for a kernel, choose the same environment.
-4. Click **Run Cell** above the imports. Each `# %%` section runs as a cell; `# %% [markdown]` sections display your written reasoning and LaTeX in the Interactive Window.
-5. Start with exercise 1.3.2. Read its exact wording in the textbook. Write your setup before using the calculation cell.
+1. Open this folder and install the recommended **Python** and **Jupyter** extensions if prompted.
+2. Open `exercises/week_01.ipynb`.
+3. Click **Select Kernel** at the top right → **Python Environments** → choose `.venv` (the project environment). If already selected, leave it as is.
+4. Run the imports cell with its ▶ button or **Shift+Enter**.
+5. Find exercise 1.3.2 and read its exact wording in Pitman. Double-click the text cell to enter your reasoning; press **Shift+Enter** to display it. Code cells are for calculations when needed.
 
-You can also use pen and paper for the reasoning, then record the essential expression and conclusion in the exercise file. There is no need to transcribe everything twice.
+Write mathematics using `$...$` inline or `$$...$$` for a displayed formula. You can work on paper first and record only the essential setup and conclusion.
 
 ## Exercise workflow
 
@@ -23,9 +23,9 @@ You can also use pen and paper for the reasoning, then record the essential expr
 
 ## Files and schedule
 
-- `exercises/week_01.py`: 7 class exercises, 6 self-study exercises and 5 exam questions.
-- `exercises/week_02.py`: 8 class exercises, 4 self-study exercises and 4 exam questions, plus supplementary 1.3.12*.
-- `exercises/template.py`: a blank template for later exercises.
+- `exercises/week_01.ipynb`: 7 class exercises, 6 self-study exercises and 5 exam questions.
+- `exercises/week_02.ipynb`: 8 class exercises, 4 self-study exercises and 4 exam questions, plus supplementary 1.3.12*.
+- `exercises/template.ipynb`: a blank template for later exercises.
 
 Weeks refer to the reading: Week 1 is Chapter 1; Week 2 is §§2.1, 2.2, 2.5 and Appendix 1. Their official exercise sessions are 11 and 18 September respectively. R.1.1 means Chapter 1, Review Exercise 1. Exercise numbers count whole exercises, not their subparts.
 
@@ -39,11 +39,7 @@ Dependencies: NumPy, SciPy, Matplotlib and IPython kernel support. With [uv](htt
 uv sync
 ```
 
-The lockfile records the selected package versions. Run a file from a terminal using:
-
-```sh
-uv run python exercises/week_01.py
-```
+The lockfile records the selected package versions. The notebooks run in VS Code using this environment; no separate Jupyter server is needed. `nbformat` and `nbclient` support notebook validation.
 
 SciPy's parameter names can differ from Pitman's. In particular, `hypergeom(M, n, N)` uses population size, number of successes in the population, then sample size. Translate your written parameters explicitly.
 
