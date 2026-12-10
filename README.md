@@ -9,7 +9,7 @@ Setup reloads `probability_calculators.py`, so updated helpers become available
 without restarting the kernel. Each calculator has editable inputs and a short
 explanation of its assumptions; the existing inputs are preserved.
 
-Use the **Calculator overview** near the top to find a calculator by topic. Coverage includes the weekly notes and adjustable exam preparation sections for 9–15 December:
+Use the **Calculator overview** near the top to find a calculator by topic. The calculators cover the main topics in the weekly notes:
 
 - Counting, binomial, hypergeometric, multinomial and Poisson probabilities.
 - Geometric and negative binomial waits, with an explicit choice of failures or total trials.
@@ -26,7 +26,7 @@ Use the **Calculator overview** near the top to find a calculator by topic. Cove
 - Independent continuous product and ratio densities, with support-aware integration.
 - Mixture and random-sum moments, occupancy counts, actual joint-PMF covariance/correlation and dependent linear-combination moments.
 - Beta–binomial posterior updating and predictive count probabilities.
-- Mock scoring after an attempt, using an answer key you enter; no real exam keys are prefilled.
+- Sampling across several categories, Poisson arrival times, conditional survival, Weibull lifetimes, transformed densities and normal quadrant probabilities.
 
 Named discrete distributions use the same event names and inclusive interval
 bounds. Normal inputs use **standard deviation**, not variance. Numerical
