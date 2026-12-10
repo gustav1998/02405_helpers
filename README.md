@@ -9,7 +9,7 @@ Setup reloads `probability_calculators.py`, so updated helpers become available
 without restarting the kernel. Each calculator has editable inputs and a short
 explanation of its assumptions; the existing inputs are preserved.
 
-Use the **Course lookup — Weeks 1–13** near the top to find a calculator by topic. Coverage includes the weekly notes and adjustable exam preparation sections for 9–15 December:
+Use the **Calculator overview** near the top to find a calculator by topic. Coverage includes the weekly notes and adjustable exam preparation sections for 9–15 December:
 
 - Counting, binomial, hypergeometric, multinomial and Poisson probabilities.
 - Geometric and negative binomial waits, with an explicit choice of failures or total trials.
@@ -56,7 +56,7 @@ Write mathematics using `$...$` inline or `$$...$$` for a displayed formula. You
 
 ## Files and schedule
 
-- `calculators.ipynb`: adjustable calculators, a Weeks 1–13 topic lookup and a lookup for submitted Week 3 exercises.
+- `calculators.ipynb`: adjustable calculators, a linked topic overview and a lookup for submitted Week 3 exercises.
 - `probability_calculators.py`: shared calculation helpers.
 - `exercise_photos/2026-10-05/`: eleven original submitted photos, numbered in submission order.
 - Obsidian: separate reading and exercise notes for each week, with corrections beside your work.
